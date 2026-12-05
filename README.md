@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://amandadiasdev.github.io"><img src="https://img.shields.io/badge/portfolio-amandadiasdev.github.io-22d3ee?style=for-the-badge&logo=gnometerminal&logoColor=white&labelColor=0d1117" alt="Portfolio"></a>
+  <a href="https://amandadiasdev.github.io"><img src="https://img.shields.io/badge/portfolio-amandadiasdev.github.io-22d3ee?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117" alt="Portfolio"></a>
   <img src="https://img.shields.io/badge/Unipampa-Software%20Engineering-0891b2?style=for-the-badge&labelColor=0d1117" alt="Unipampa, Software Engineering">
   <img src="https://img.shields.io/badge/Alegrete-Brazil-67e8f9?style=for-the-badge&labelColor=0d1117" alt="Alegrete, Brazil">
 </p>
@@ -17,7 +17,7 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
 - 🔬 Undergraduate research fellow (FAPERGS PROBIC scholarship, 2026) in **XAIID**, a project on intelligent and explainable intrusion detection for cyber-physical systems, advised by Prof. Silvio Ereno Quincozes.
 - 🛡️ I train and evaluate machine learning models that detect network attacks, then use Explainable AI (XAI) to show which features made the model flag a sample.
 - 🧪 I also study how AI coding agents follow a repository's conventions, with a controlled experiment of 120 Claude Code sessions.
-- 💻 Try my portfolio, a browser terminal that answers to `help`, at [amandadiasdev.github.io](https://amandadiasdev.github.io).
+- 💻 My portfolio at [amandadiasdev.github.io](https://amandadiasdev.github.io) shows my research and projects, including private ones.
 
 ## Featured projects
 
