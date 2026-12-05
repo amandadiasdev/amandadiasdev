@@ -1,4 +1,4 @@
-<!-- Animated terminal header for the GitHub profile README: types four lines, then blinks a cursor. -->
+<!-- Animated terminal header for the GitHub profile README: types four lines with CSS animations, then blinks a cursor. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-label="Terminal: whoami, Amanda Dias, Software Engineering student at Unipampa, Brazil. Focus: explainable intrusion detection, machine learning, clean and testable code.">
   <style>
     .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; }
@@ -8,16 +8,13 @@
     .hi { fill: #67e8f9; font-weight: 700; }
     .cursor { fill: #22d3ee; animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
+    .cover { transform-box: fill-box; transform-origin: right; animation-name: type; animation-fill-mode: both; }
+    @keyframes type { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+    .last { opacity: 0; animation: show 0.01s 6.3s forwards; }
+    @keyframes show { to { opacity: 1; } }
     .glow { animation: glow 4s ease-in-out infinite; }
     @keyframes glow { 50% { stroke-opacity: 0.35; } }
   </style>
-
-  <defs>
-    <clipPath id="c1"><rect x="20" y="70" height="34" width="0"><animate attributeName="width" from="0" to="820" begin="0.4s" dur="0.8s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c2"><rect x="20" y="104" height="34" width="0"><animate attributeName="width" from="0" to="820" begin="1.4s" dur="1.6s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c3"><rect x="20" y="138" height="34" width="0"><animate attributeName="width" from="0" to="820" begin="3.3s" dur="0.9s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c4"><rect x="20" y="172" height="34" width="0"><animate attributeName="width" from="0" to="820" begin="4.4s" dur="1.8s" fill="freeze"/></rect></clipPath>
-  </defs>
 
   <rect x="2" y="2" width="856" height="246" rx="14" fill="#0d1117"/>
   <rect class="glow" x="2" y="2" width="856" height="246" rx="14" fill="none" stroke="#22d3ee" stroke-width="2"/>
@@ -28,14 +25,18 @@
   <text x="430" y="29" text-anchor="middle" class="t out" font-size="15">amanda@unipampa: ~</text>
 
   <g class="t">
-    <text x="28" y="94" clip-path="url(#c1)"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
-    <text x="28" y="128" clip-path="url(#c2)"><tspan class="hi">Amanda Dias</tspan><tspan class="out">, Software Engineering student @ Unipampa, Brazil</tspan></text>
-    <text x="28" y="162" clip-path="url(#c3)"><tspan class="prompt">$ </tspan><tspan class="cmd">cat focus.txt</tspan></text>
-    <text x="28" y="196" clip-path="url(#c4)"><tspan class="out">explainable intrusion detection · machine learning · testable code</tspan></text>
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="6.3s" dur="0.01s" fill="freeze"/>
+    <text x="28" y="94"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
+    <text x="28" y="128"><tspan class="hi">Amanda Dias</tspan><tspan class="out">, Software Engineering student @ Unipampa, Brazil</tspan></text>
+    <text x="28" y="162"><tspan class="prompt">$ </tspan><tspan class="cmd">cat focus.txt</tspan></text>
+    <text x="28" y="196"><tspan class="out">explainable intrusion detection · machine learning · testable code</tspan></text>
+    <g class="last">
       <text x="28" y="230"><tspan class="prompt">$ </tspan></text>
       <rect class="cursor" x="54" y="213" width="11" height="22"/>
     </g>
   </g>
+  <!-- Covers in the background colour shrink to the right in steps, so each line looks typed. -->
+  <rect class="cover" style="animation-delay:0.4s;animation-duration:0.8s;animation-timing-function:steps(8)" x="20" y="72" width="830" height="32" fill="#0d1117"/>
+  <rect class="cover" style="animation-delay:1.4s;animation-duration:1.6s;animation-timing-function:steps(49)" x="20" y="106" width="830" height="32" fill="#0d1117"/>
+  <rect class="cover" style="animation-delay:3.3s;animation-duration:0.9s;animation-timing-function:steps(15)" x="20" y="140" width="830" height="32" fill="#0d1117"/>
+  <rect class="cover" style="animation-delay:4.4s;animation-duration:1.8s;animation-timing-function:steps(66)" x="20" y="174" width="830" height="32" fill="#0d1117"/>
 </svg>
