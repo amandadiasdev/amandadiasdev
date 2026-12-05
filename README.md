@@ -29,7 +29,7 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
       <br><br><code>Python</code> <code>scikit-learn</code> <code>NSL-KDD</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amandadiasdev/tracexai-ids">🔍 TraceXAI-IDS</a></h3>
+      <h3>🔍 TraceXAI-IDS <sub><code>private</code></sub></h3>
       Explainable IDS layer that pairs XGBoost with SHAP on ERENO IEC 61850 traffic, the protocol used in electrical substations.
       <br><br><code>Python</code> <code>XGBoost</code> <code>SHAP</code>
     </td>
