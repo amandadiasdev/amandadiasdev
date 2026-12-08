@@ -21,7 +21,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: "pacman"
 
-      # Swapping GitHub's green levels for the snake's cyan and painting the cyan ghost pink.
+      # Swapping GitHub's green levels for the snake's cyan and painting the ghosts lime and purple.
       - uses: actions/checkout@v4
         with:
           path: repo

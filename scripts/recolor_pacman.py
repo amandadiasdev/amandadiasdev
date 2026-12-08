@@ -1,4 +1,4 @@
-# Recoloring the generated Pac-Man SVGs, turning GitHub's green levels into the snake's cyan and the cyan and blue ghosts into lime so they stand out on the grid.
+# Recoloring the generated Pac-Man SVGs, turning GitHub's green levels into the snake's cyan, the cyan ghost into lime and the blue ghost into purple.
 import base64
 import io
 import re
@@ -32,6 +32,8 @@ def repaint_blue_ghosts(match):
     both ghosts and their anti-aliased edges. The other ghosts also have a few blue
     pupil pixels, so an image is repainted only when its blue pixels form a whole body.
     The cyan body has a lot of green and the blue body has little, which tells them apart.
+    The lime ghost keeps its white eyes and gets black pupils, which are
+    the blue pixels with little green that would otherwise turn lime.
     """
     image = Image.open(io.BytesIO(base64.b64decode(match.group(1)))).convert("RGBA")
     pixels = image.get_flattened_data()
@@ -39,11 +41,19 @@ def repaint_blue_ghosts(match):
     body_greens = [pixel[1] for pixel, in_body in zip(pixels, body) if in_body]
     if len(body_greens) < MINIMUM_BODY_PIXELS:
         return match.group(0)
-    new_color = LIME if sum(body_greens) / len(body_greens) > 150 else PURPLE
+    is_lime = sum(body_greens) / len(body_greens) > 150
+    body_color = LIME if is_lime else PURPLE
+    pupil = [
+        is_lime and in_body and pixel[1] < 150 for pixel, in_body in zip(pixels, body)
+    ]
     image.putdata(
         [
-            new_color + (pixel[3],) if in_body else pixel
-            for pixel, in_body in zip(pixels, body)
+            (
+                (0, 0, 0, pixel[3])
+                if in_pupil
+                else body_color + (pixel[3],) if in_body else pixel
+            )
+            for pixel, in_body, in_pupil in zip(pixels, body, pupil)
         ]
     )
     png_bytes = io.BytesIO()
