@@ -21,6 +21,18 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: "pacman"
 
+      # Swapping GitHub's green levels for the snake's cyan and painting the cyan ghost pink.
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Recolor grid and ghost
+        run: |
+          pip install pillow
+          python repo/scripts/recolor_pacman.py dist
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
