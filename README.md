@@ -1,4 +1,4 @@
-<!-- GitHub profile README for amandadiasdev: animated terminal header, research, featured projects, stack and contribution snake. -->
+<!-- GitHub profile README for amandadiasdev: animated terminal header, research, featured projects, stack and contribution Pac-Man. -->
 
 <p align="center">
   <img src="assets/header.svg" width="100%" alt="Animated terminal introducing Amanda Dias, Software Engineering student at Unipampa">
@@ -66,11 +66,11 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
   <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,sklearn,latex,git,github,linux&perline=11" alt="Python, Java, JavaScript, TypeScript, HTML, CSS, scikit-learn, LaTeX, Git, GitHub, Linux">
 </p>
 
-## Contribution snake
+## Contribution Pac-Man
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amandadiasdev/amandadiasdev/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/amandadiasdev/amandadiasdev/output/snake-light.svg" alt="Snake eating the contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amandadiasdev/amandadiasdev/output/pacman-contribution-graph-dark.svg">
+    <img src="https://raw.githubusercontent.com/amandadiasdev/amandadiasdev/output/pacman-contribution-graph.svg" alt="Pac-Man eating the contribution graph">
   </picture>
 </p>
