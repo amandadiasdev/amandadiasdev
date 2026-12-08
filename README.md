@@ -70,7 +70,7 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amandadiasdev/amandadiasdev/output/pacman-contribution-graph-dark.svg">
-    <img src="https://raw.githubusercontent.com/amandadiasdev/amandadiasdev/output/pacman-contribution-graph.svg" alt="Pac-Man eating the contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amandadiasdev/amandadiasdev/output/pacman-contribution-graph-dark.svg?v=2">
+    <img src="https://raw.githubusercontent.com/amandadiasdev/amandadiasdev/output/pacman-contribution-graph.svg?v=2" alt="Pac-Man eating the contribution graph">
   </picture>
 </p>
