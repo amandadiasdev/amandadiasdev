@@ -37,7 +37,7 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/amandadiasdev/py-pip-man">📦 PyPipMan</a></h3>
-      Reads <code>pyproject.toml</code>, requirements and lock files, walks the source with the AST and reports ghost, zombie, missing, unused and outdated dependencies. Ships a CLI, a TUI and a Tkinter dashboard.
+      Reads <code>pyproject.toml</code>, requirements and lock files, walks the source with the AST and reports ghost, zombie, missing, unused and outdated dependencies. Ships a CLI, a TUI and a Tkinter dashboard. Group coursework.
       <br><br><code>Python</code> <code>AST</code> <code>Click</code> <code>rich</code>
     </td>
     <td width="50%" valign="top">
@@ -54,8 +54,20 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/amandadiasdev/simulador-bancario-threads">🏦 Bank Race Condition Lab</a></h3>
-      ATM threads share one balance. Without mutual exclusion the writes overwrite each other, and a <code>Semaphore(1)</code> fixes it. An auditor finds lost updates in the trace.
+      ATM threads share one balance. Without mutual exclusion the writes overwrite each other, and a <code>Semaphore(1)</code> fixes it. An auditor finds lost updates in the trace. Operating Systems coursework.
       <br><br><code>Python</code> <code>Threads</code> <code>Concurrency</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/amandadiasdev/Archlab.ai">🎓 Archlab.ai</a></h3>
+      Prototype of a learning platform where students build real artifacts and explain their technical decisions. It runs on simulated data.
+      <br><br><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/amandadiasdev/teoria-computacao-soma">➕ 2 + 1 in four models</a></h3>
+      The same sum solved step by step in four models of computation, in the browser. Theory of Computation coursework.
+      <br><br><code>JavaScript</code> <code>Theory of computation</code>
     </td>
   </tr>
 </table>
