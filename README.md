@@ -65,9 +65,9 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
       <br><br><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amandadiasdev/teoria-computacao-soma">➕ 2 + 1 in four models</a></h3>
-      The same sum solved step by step in four models of computation, in the browser. Theory of Computation coursework.
-      <br><br><code>JavaScript</code> <code>Theory of computation</code>
+      <h3><a href="https://github.com/amandadiasdev/taskMy">🐱 taskMy</a></h3>
+      A desktop app for tasks, notes and gift lists that works offline and keeps the data on your computer.
+      <br><br><code>Python</code> <code>PySide6</code> <code>React</code> <code>SQLite</code>
     </td>
   </tr>
 </table>
