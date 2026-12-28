@@ -48,6 +48,30 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/amandadiasdev/pampapos">🎓 PampaPós</a></h3>
+      Academic monitoring for graduate programs, with work plans, credits, examinations and deadlines. The academic rules run on a logic engine built by the team. Group coursework.
+      <br><br><code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Firestore</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/amandadiasdev/loupe-ai">🔍 LoupeAI</a></h3>
+      Finds contribution patterns in GitHub pull requests. A functional pipeline cleans the data, an LLM classifies each record and a Streamlit dashboard shows the report. Group coursework.
+      <br><br><code>Python</code> <code>Streamlit</code> <code>LLM</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/amandadiasdev/release-planning-genetic-algorithm">🧬 Release planning with a genetic algorithm</a></h3>
+      Picks the requirements of the next release, with more customer satisfaction and less risk within the team's hours. With 20 requirements it found 82% to 87% of the exact Pareto front, against 17% to 21% for random search. Group coursework.
+      <br><br><code>Python</code> <code>React</code> <code>Optimization</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/amandadiasdev/preen-sort">🪶 Preen Sort</a></h3>
+      A sorting algorithm I designed and compared with five classic ones on 9,000 arrays. It comes first on nearly sorted data and last on random data. Coursework.
+      <br><br><code>Python</code> <code>C++</code> <code>Benchmark</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/amandadiasdev/balanced-search-trees">🌳 Augmented AVL Tree</a></h3>
       AVL tree with parent links and per-node metadata that answers range-maximum queries. Checked by property tests against a sorted list, a structural validator and trace comparison with an oracle.
       <br><br><code>Python</code> <code>Data structures</code> <code>Testing</code>
@@ -60,7 +84,7 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amandadiasdev/Archlab.ai">🎓 Archlab.ai</a></h3>
+      <h3><a href="https://github.com/amandadiasdev/Archlab.ai">🏗️ Archlab.ai</a></h3>
       Prototype of a learning platform where students build real artifacts and explain their technical decisions. It runs on simulated data.
       <br><br><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code>
     </td>
@@ -68,6 +92,13 @@ I'm Amanda, a Software Engineering student at the Federal University of Pampa (U
       <h3><a href="https://github.com/amandadiasdev/taskMy">🐱 taskMy</a></h3>
       A desktop app for tasks, notes and gift lists that works offline and keeps the data on your computer.
       <br><br><code>Python</code> <code>PySide6</code> <code>React</code> <code>SQLite</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/amandadiasdev/cephfs-beegfs-iozone">💾 CephFS, BeeGFS and IOZone</a></h3>
+      Compares two distributed file systems and measures EXT4 and NTFS with IOZone. EXT4 wrote 4.6x faster in the sequential test on one laptop, with NTFS running through ntfs-3g. Operating Systems coursework, in a pair.
+      <br><br><code>Linux</code> <code>Bash</code> <code>Python</code>
     </td>
   </tr>
 </table>
